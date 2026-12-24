@@ -1,0 +1,5 @@
+.theia/
+.svn/
+
+# examples that came with the libraries
+examples/
